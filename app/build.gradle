@@ -1,0 +1,7 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'de.local.wiimremote'
+ compileSdk 35
+ defaultConfig { applicationId 'de.local.wiimremote'; minSdk 23; targetSdk 28; versionCode 1; versionName '0.1' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
